@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="League of Juiz de Fora: competição, games e cultura geek. Confira a programação e faça sua inscrição.">
+    <title>League of Juiz de Fora | Games, competição e cultura geek</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="js.js" defer></script>
+</head>
+<body>
+    <header class="cabecalho-site">
+        <img class="imagem-cabecalho" src="img/lol cabecalho.jpg" alt="">
+        <div class="conteudo-cabecalho">
+            <a class="marca" href="index.html">LEAGUE <span>JUIZ DE FORA</span></a>
+            <nav class="menu-principal" aria-label="Navegação principal">
+                <a href="index.html">Início</a>
+                <a href="#programacao">Programação</a>
+                <a href="#competicao">Competição</a>
+                <a href="#informacoes">Informações</a>
+                <a class="botao-navegacao" href="inscricao.html">Inscreva-se</a>
+            </nav>
+            <div class="texto-destaque">
+                <p class="texto-superior">JOGOS • COMUNIDADE • CULTURA GEEK</p>
+                <h1>Seu próximo jogo começa aqui.</h1>
+                <p>Três dias de competição e diversão para a comunidade gamer de Juiz de Fora.</p>
+                <div class="acoes-destaque">
+                    <a class="botao botao-principal" href="inscricao.html">Fazer inscrição</a>
+                    <a class="botao botao-secundario" href="inscricao.html#ingressos">Ingressos</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="resumo-evento largura-conteudo" aria-label="Resumo do evento">
+            <div><span class="rotulo-resumo">Duração</span><strong>3 dias</strong></div>
+            <div><span class="rotulo-resumo">Local</span><strong>A confirmar</strong></div>
+            <div><span class="rotulo-resumo">Inscrições registradas</span><strong id="registration-count" aria-live="polite">0</strong></div>
+            <p class="nota-local">Contagem demonstrativa neste navegador; não representa inscrições globais.</p>
+        </section>
+
+        <section class="secao largura-conteudo secao-sobre" id="evento">
+            <div class="texto-secao">
+                <p class="texto-superior">SOBRE O EVENTO</p>
+                <h2>Jogue, torça e encontre sua comunidade.</h2>
+                <p>Um encontro para quem compete, acompanha partidas ou quer curtir o universo dos games. A programação reúne campeonato de League of Legends, atividades para o público e opções de alimentação.</p>
+                <p>As datas, o endereço e os detalhes finais serão divulgados pela organização.</p>
+                <a class="link-texto" href="#informacoes">Ver informações e regras <span aria-hidden="true">→</span></a>
+            </div>
+            <figure class="imagem-evento">
+                <img src="img/competitivo.jpg" alt="Imagem relacionada à competição de games">
+                <figcaption>Competição e comunidade gamer</figcaption>
+            </figure>
+        </section>
+
+        <section class="secao secao-escura" id="programacao">
+            <div class="largura-conteudo">
+                <div class="titulo-secao">
+                    <div>
+                        <p class="texto-superior">PLANEJE SUA VISITA</p>
+                        <h2>Programação</h2>
+                    </div>
+                    <p>Filtre as atividades por categoria. Horários e datas estão sujeitos à confirmação.</p>
+                </div>
+                <div class="barra-filtros" role="group" aria-label="Filtrar programação por categoria">
+                    <button class="botao-filtro ativo" type="button" data-filter="all" aria-pressed="true">Tudo</button>
+                    <button class="botao-filtro" type="button" data-filter="competicao" aria-pressed="false">Competição</button>
+                    <button class="botao-filtro" type="button" data-filter="comunidade" aria-pressed="false">Comunidade</button>
+                    <button class="botao-filtro" type="button" data-filter="alimentacao" aria-pressed="false">Alimentação</button>
+                </div>
+                <div class="grade-programacao">
+                    <article class="cartao-programacao" data-category="competicao">
+                        <span class="dia-programacao">DIA 1 • HORÁRIO A CONFIRMAR</span>
+                        <h3>Abertura e quartas de final</h3>
+                        <p>Credenciamento das equipes e início das partidas competitivas.</p>
+                        <span class="etiqueta-categoria">Competição</span>
+                    </article>
+                    <article class="cartao-programacao" data-category="competicao">
+                        <span class="dia-programacao">DIA 2 • HORÁRIO A CONFIRMAR</span>
+                        <h3>Semifinais</h3>
+                        <p>As equipes classificadas disputam uma vaga na final.</p>
+                        <span class="etiqueta-categoria">Competição</span>
+                    </article>
+                    <article class="cartao-programacao" data-category="competicao">
+                        <span class="dia-programacao">DIA 3 • HORÁRIO A CONFIRMAR</span>
+                        <h3>Final e encerramento</h3>
+                        <p>Grande final e anúncio das premiações, a confirmar pela organização.</p>
+                        <span class="etiqueta-categoria">Competição</span>
+                    </article>
+                    <article class="cartao-programacao" data-category="comunidade">
+                        <span class="dia-programacao">DURANTE O EVENTO</span>
+                        <h3>Encontro da comunidade</h3>
+                        <p>Espaço para acompanhar as partidas e encontrar outros fãs de games.</p>
+                        <span class="etiqueta-categoria">Comunidade</span>
+                    </article>
+                    <article class="cartao-programacao" data-category="alimentacao">
+                        <span class="dia-programacao">DURANTE O EVENTO</span>
+                        <h3>Área de alimentação</h3>
+                        <p>Opções de lanches, bebidas e doces. Expositores serão anunciados.</p>
+                        <span class="etiqueta-categoria">Alimentação</span>
+                    </article>
+                </div>
+                <p class="filtro-vazio" hidden>Nenhuma atividade nesta categoria.</p>
+            </div>
+        </section>
+
+        <section class="secao largura-conteudo" id="competicao">
+            <div class="titulo-secao">
+                <div>
+                    <p class="texto-superior">TORNEIO DE LEAGUE OF LEGENDS</p>
+                    <h2>Grade competitiva</h2>
+                </div>
+                <p>Chaves ilustrativas. Equipes, confrontos e resultados serão atualizados pela organização.</p>
+            </div>
+            <div class="chave-torneio" aria-label="Etapas da competição">
+                <article class="etapa-torneio">
+                    <h3>Quartas de final</h3>
+                    <div class="partida"><span>Equipe classificada</span><span>A definir</span></div>
+                    <div class="partida"><span>Equipe classificada</span><span>A definir</span></div>
+                    <div class="partida"><span>Equipe classificada</span><span>A definir</span></div>
+                    <div class="partida"><span>Equipe classificada</span><span>A definir</span></div>
+                </article>
+                <article class="etapa-torneio">
+                    <h3>Semifinais</h3>
+                    <div class="partida"><span>Vencedora QF 1</span><span>A definir</span></div>
+                    <div class="partida"><span>Vencedora QF 2</span><span>A definir</span></div>
+                    <div class="partida"><span>Vencedora QF 3</span><span>A definir</span></div>
+                    <div class="partida"><span>Vencedora QF 4</span><span>A definir</span></div>
+                </article>
+                <article class="etapa-torneio">
+                    <h3>Final</h3>
+                    <div class="partida"><span>Finalistas</span><span>A definir</span></div>
+                    <p class="nota-chave">A disputa pelo terceiro lugar será confirmada.</p>
+                </article>
+            </div>
+            <div class="painel-premiacao" id="premiacoes">
+                <div>
+                    <p class="texto-superior">PREMIAÇÕES</p>
+                    <h3>Prêmios para os destaques do torneio</h3>
+                </div>
+                <p>Valores, itens e critérios de premiação serão divulgados pela organização antes do evento.</p>
+            </div>
+        </section>
+
+        <section class="secao secao-escura" id="alimentacao">
+            <div class="largura-conteudo">
+                <div class="titulo-secao">
+                    <div>
+                        <p class="texto-superior">PAUSA ENTRE AS PARTIDAS</p>
+                        <h2>Comidas e bebidas</h2>
+                    </div>
+                    <p>Uma área dedicada para recarregar as energias. Os nomes dos estabelecimentos participantes serão anunciados em breve.</p>
+                </div>
+                <div class="carrossel-alimentacao" aria-label="Categorias de alimentação">
+                    <button class="botao-carrossel carrossel-anterior" type="button" aria-label="Ver opções anteriores">‹</button>
+                    <div class="lista-alimentacao">
+                        <article class="cartao-alimentacao"><span aria-hidden="true">🍔</span><h3>Lanches</h3><p>Expositores a confirmar</p></article>
+                        <article class="cartao-alimentacao"><span aria-hidden="true">🍕</span><h3>Refeições</h3><p>Expositores a confirmar</p></article>
+                        <article class="cartao-alimentacao"><span aria-hidden="true">🥤</span><h3>Bebidas</h3><p>Expositores a confirmar</p></article>
+                        <article class="cartao-alimentacao"><span aria-hidden="true">🍰</span><h3>Doces</h3><p>Expositores a confirmar</p></article>
+                    </div>
+                    <button class="botao-carrossel carrossel-proximo" type="button" aria-label="Ver próximas opções">›</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="secao largura-conteudo" id="informacoes">
+            <div class="titulo-secao">
+                <div>
+                    <p class="texto-superior">ANTES DE PARTICIPAR</p>
+                    <h2>Informações e regras</h2>
+                </div>
+                <p>Consulte as orientações iniciais. A organização divulgará o regulamento completo e as atualizações antes do evento.</p>
+            </div>
+            <div class="grade-informacoes">
+                <article class="cartao-informacao"><h3>Inscrição de equipes</h3><p>Informe uma equipe e seus participantes no formulário. O responsável deve confirmar que leu as condições da inscrição.</p></article>
+                <article class="cartao-informacao"><h3>Formato competitivo</h3><p>O torneio está previsto para oito equipes, com quartas de final, semifinais e final. Formato e critérios serão confirmados pela organização.</p></article>
+                <article class="cartao-informacao"><h3>Datas e local</h3><p>O evento terá três dias. Datas, endereço, horários e classificação etária ainda serão confirmados.</p></article>
+                <article class="cartao-informacao"><h3>Conduta</h3><p>Respeite participantes, equipe organizadora e público. Regras de jogo, elegibilidade e penalidades serão publicadas no regulamento oficial.</p></article>
+            </div>
+            <a class="botao botao-principal botao-secao" href="inscricao.html">Ir para inscrições</a>
+        </section>
+    </main>
+
+    <footer class="rodape-site">
+        <div class="largura-conteudo conteudo-rodape">
+            <a class="marca" href="index.html">LEAGUE <span>JUIZ DE FORA</span></a>
+            <p>Informações sujeitas a atualização pela organização do evento.</p>
+        </div>
+    </footer>
+</body>
+</html>

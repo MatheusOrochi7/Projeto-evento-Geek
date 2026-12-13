@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Faça a inscrição demonstrativa de sua equipe para a League de Juiz de Fora.">
+    <title>Inscrições | League de Juiz de Fora</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="js.js" defer></script>
+</head>
+<body>
+    <header class="cabecalho-secundario">
+        <div class="largura-conteudo conteudo-cabecalho-secundario">
+            <a class="marca" href="index.html">LEAGUE <span>JUIZ DE FORA</span></a>
+            <nav class="menu-principal" aria-label="Navegação principal">
+                <a href="index.html">Início</a>
+                <a href="index.html#programacao">Programação</a>
+                <a href="index.html#informacoes">Informações e regras</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="largura-conteudo pagina-inscricao">
+        <div class="introducao-inscricao">
+            <p class="texto-superior">LEAGUE OF JUIZ DE FORA</p>
+            <h1>Inscrição da equipe</h1>
+            <p>Preencha os dados do time e escolha o dia da competição.</p>
+            <div class="contador-inscricao">
+                <span>Inscrições demonstrativas neste navegador</span>
+                <strong id="registration-count" aria-live="polite">0</strong>
+            </div>
+        </div>
+
+        <section class="painel-formulario" aria-labelledby="team-form-title">
+            <h2 id="team-form-title">Dados da equipe</h2>
+            <form id="registration-form">
+                <div class="campo-formulario">
+                    <label for="team-name">Nome da equipe</label>
+                    <input id="team-name" name="teamName" type="text" autocomplete="organization" required maxlength="80">
+                </div>
+                <div class="campo-formulario">
+                    <label for="responsible-email">E-mail do responsável</label>
+                    <input id="responsible-email" name="email" type="email" autocomplete="email" required maxlength="254">
+                </div>
+                <div class="campo-formulario">
+                    <label for="competition-day">Dia da competição</label>
+                    <select id="competition-day" name="competitionDay" required>
+                        <option value="">Selecione um dia</option>
+                        <option value="dia-1">Dia 1 — Quartas de final</option>
+                        <option value="dia-2">Dia 2 — Semifinais</option>
+                        <option value="dia-3">Dia 3 — Final</option>
+                    </select>
+                    <small>As datas e horários serão divulgados pela organização.</small>
+                </div>
+                <div class="campo-formulario">
+                    <label for="participants">Nome dos participantes</label>
+                    <textarea id="participants" name="participants" rows="5" required maxlength="1000" aria-describedby="participants-help"></textarea>
+                    <small id="participants-help">Informe um participante por linha. Não inclua dados pessoais além dos nomes.</small>
+                </div>
+                <label class="campo-selecao">
+                    <input type="checkbox" name="awareness" required>
+                    <span>Declaro que li as informações e estou ciente de que datas, regras e premiações serão confirmadas pela organização.</span>
+                </label>
+                <button class="botao botao-principal botao-enviar-formulario" type="submit">Registrar inscrição demonstrativa</button>
+                <p class="retorno-formulario" id="registration-feedback" role="status" aria-live="polite"></p>
+            </form>
+            <p class="aviso-demonstracao">Demonstração sem banco de dados: nenhum dado pessoal do formulário é enviado ou salvo. O contador é local a este navegador e não representa inscrições reais.</p>
+        </section>
+
+        <section class="painel-ingresso" id="ingressos" aria-labelledby="ticket-title">
+            <div>
+                <p class="texto-superior">PÚBLICO VISITANTE</p>
+                <h2 id="ticket-title">Ingresso do evento</h2>
+                <p>Use a opção abaixo para simular uma reserva. Preço, disponibilidade e forma de pagamento ainda dependem de confirmação da organização.</p>
+            </div>
+            <div class="acao-ingresso">
+                <span class="preco-ingresso">Preço a definir</span>
+                <button class="botao botao-secundario" id="ticket-button" type="button">Simular reserva de ingresso</button>
+                <p id="ticket-feedback" class="retorno-formulario" role="status" aria-live="polite"></p>
+                <small id="ticket-count">0 reservas simuladas neste navegador</small>
+            </div>
+        </section>
+    </main>
+
+    <footer class="rodape-site">
+        <div class="largura-conteudo conteudo-rodape">
+            <a class="marca" href="index.html">LEAGUE <span>JUIZ DE FORA</span></a>
+            <p><a href="index.html">Voltar para a página inicial</a></p>
+        </div>
+    </footer>
+</body>
+</html>
